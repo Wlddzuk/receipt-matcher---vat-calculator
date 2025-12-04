@@ -1,0 +1,5 @@
+{
+  "name": "Receipt Matcher & VAT Calculator",
+  "description": "An intelligent tool to parse receipt data from Excel/CSV, resolve fuzzy name matches using AI logic, and calculate individual totals with VAT.",
+  "requestFramePermissions": []
+}
